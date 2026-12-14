@@ -1,0 +1,61 @@
+<!doctype html>
+<html lang="ru">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#760c12">
+  <meta name="description" content="Особенное новогоднее поздравление">
+  <title>Новогоднее чудо</title>
+  <link rel="stylesheet" href="style.css">
+  <script src="config.js"></script>
+  <script src="app.js" defer></script>
+</head>
+<body>
+  <main class="page-shell">
+    <section class="hero" id="top" aria-live="polite">
+      <img class="ornament ornament--candy" src="candy-cane.png" alt="" aria-hidden="true">
+      <img class="ornament ornament--hat" src="santa-hat.png" alt="" aria-hidden="true">
+      <img class="ornament ornament--gift" src="gift.png" alt="" aria-hidden="true">
+      <img class="ornament ornament--tree" src="tree.png" alt="" aria-hidden="true">
+
+      <div class="hero-copy">
+        <p class="eyebrow">ДЛЯ ТЕБЯ, <span id="recipient-label">АЛИНА</span></p>
+        <h1><span class="heading-small">До</span><em>Нового</em></h1>
+        <p class="year-word">года</p>
+        <p class="season-note" id="intro-copy">Пусть всё самое тёплое и прекрасное уже будет на пороге.</p>
+      </div>
+
+      <div class="countdown-card">
+        <p class="countdown-heading" id="countdown-heading">ДО НОВОГО ГОДА</p>
+        <div class="timer" id="timer" aria-label="Обратный отсчёт">
+          <div class="time-unit"><span class="time-number" id="days">000</span><span class="time-label">дней</span></div>
+          <span class="time-colon">:</span>
+          <div class="time-unit"><span class="time-number" id="hours">00</span><span class="time-label">часов</span></div>
+          <span class="time-colon">:</span>
+          <div class="time-unit"><span class="time-number" id="minutes">00</span><span class="time-label">минут</span></div>
+          <span class="time-colon">:</span>
+          <div class="time-unit"><span class="time-number" id="seconds">00</span><span class="time-label">секунд</span></div>
+        </div>
+        <p class="target-note" id="target-note">31 декабря · полночь · Москва</p>
+        <button id="gift-button" class="gift-button" type="button" disabled>
+          <span id="button-label">Подарок откроется в полночь</span><span class="button-arrow" aria-hidden="true">↗</span>
+        </button>
+        <p class="unlock-note" id="unlock-note">А пока — загадай самое заветное желание</p>
+      </div>
+    </section>
+  </main>
+
+  <div class="modal-backdrop" id="gift-modal" aria-hidden="true">
+    <section class="gift-modal" role="dialog" aria-modal="true" aria-labelledby="gift-title">
+      <button class="close-button" id="close-modal" type="button" aria-label="Закрыть">×</button>
+      <div class="modal-sparkle" aria-hidden="true">✧</div>
+      <p class="modal-eyebrow" id="gift-eyebrow">ТВОЙ ПОДАРОК УЖЕ ЖДЁТ</p>
+      <h2 id="gift-title">Маленький секрет — большой сюрприз</h2>
+      <p class="modal-message" id="gift-message"></p>
+      <div class="video-wrap" id="video-wrap" hidden><video id="gift-video" controls playsinline preload="metadata"></video></div>
+      <p class="modal-signature" id="modal-signature"></p>
+      <button class="modal-done" id="done-button" type="button">Улыбнуться и закрыть <span>✦</span></button>
+    </section>
+  </div>
+</body>
+</html>
